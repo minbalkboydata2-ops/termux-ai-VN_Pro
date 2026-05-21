@@ -1,0 +1,7 @@
+{
+    "device_name": "LM-V500N",
+    "android_version": "Android 12",
+    "ip_address": "192.168.1.5",
+    "status": "Online",
+    "role": "Worker-Node"
+}
